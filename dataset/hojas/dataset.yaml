@@ -1,0 +1,5 @@
+# Dataset de hojas (segmentación). Rutas relativas a este archivo.
+train: images/train
+val: images/val
+nc: 1
+names: ["Hoja"]
