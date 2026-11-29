@@ -1,0 +1,17 @@
+# Archivos grandes: se publican en Releases, no en Git
+dataset/**/images/
+dataset/**/labels/
+dataset/fotos_nuevas/
+modelos/
+videos/
+resultados/
+release/
+*.pt
+*_ncnn_model/
+entrenamiento/runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
